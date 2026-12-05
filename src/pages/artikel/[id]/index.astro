@@ -1,0 +1,24 @@
+---
+import { getCollection, render } from 'astro:content';
+import ArticleLayout from '../../../layouts/ArticleLayout.astro';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('artikel', ({ data }) => import.meta.env.DEV || !data.draft);
+  return entries.map((entry) => ({ params: { id: entry.id }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+---
+<ArticleLayout entry={entry}>
+  {entry.data.heroImage && (
+    <figure class="article-hero">
+      <img src={entry.data.heroImage} alt={entry.data.heroAlt || entry.data.title} width="1800" height="900" loading="eager" decoding="async" />
+    </figure>
+  )}
+  <Content />
+  <div slot="sidebar" class="card">
+    <div class="card-number">{entry.data.section}</div>
+    <p>{entry.data.description}</p>
+  </div>
+</ArticleLayout>

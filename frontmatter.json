@@ -1805,7 +1805,7 @@
       "fileType": "md",
       "clearEmpty": true,
       "template": "[[workspace]]/.frontmatter/templates/artikel.md",
-      "previewPath": "'fotografie/' + $fileName",
+      "previewPath": "'artikel/' + $fileName",
       "fields": [
         {
           "title": "Inhaltstyp",
