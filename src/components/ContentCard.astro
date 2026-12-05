@@ -1,7 +1,8 @@
 ---
-const { href, eyebrow, title, description, tags = [] } = Astro.props;
+const { href, eyebrow, title, description, tags = [], image, imageAlt = title } = Astro.props;
 ---
 <a class="card card-link" href={href}>
+  {image && <img class="editorial-card-image" src={image} alt={imageAlt} loading="lazy" decoding="async" />}
   <div class="card-number">{eyebrow}</div>
   <h3>{title}</h3>
   <p>{description}</p>
