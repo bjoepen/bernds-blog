@@ -5,7 +5,7 @@ description: Aus der Idee eines neuen SSD-NAS wurde die Wiederentdeckung vorhand
 pubDate: 2026-12-20T11:56:03.113Z
 draft: false
 section: Erfahrungen
-heroAlt: ""
+heroAlt: "Heimischer Arbeitsplatz mit NAS, Computer und Kaffeetasse im warmen Morgenlicht"
 categories: []
 tags: []
 seoTitle: ""
