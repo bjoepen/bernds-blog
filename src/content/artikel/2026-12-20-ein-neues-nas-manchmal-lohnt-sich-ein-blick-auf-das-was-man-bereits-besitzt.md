@@ -5,7 +5,6 @@ description: Aus der Idee eines neuen SSD-NAS wurde die Wiederentdeckung vorhand
 pubDate: 2026-12-20T11:56:03.113Z
 draft: false
 section: Erfahrungen
-heroImage: /images/heroes/Gemütliches Heimstudio mit Speichertechnik.png
 heroAlt: ""
 categories: []
 tags: []
@@ -14,7 +13,8 @@ seoDescription: ""
 canonical: ""
 ogImage: ""
 fmContentType: artikel
-updatedDate: 2026-12-20T11:59:18.212Z
+updatedDate: 2026-12-20T12:04:21.528Z
+heroImage: /images/heroes/nas-vorhandene-technik.png
 ---
 
 Eigentlich begann alles mit einer sonntäglichen Überlegung bei einer Tasse Kaffee. Ein kompaktes, möglichst lautloses NAS auf SSD-Basis wäre doch eine interessante Ergänzung meiner heimischen IT-Infrastruktur.
