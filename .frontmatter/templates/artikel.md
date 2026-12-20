@@ -15,12 +15,16 @@ canonical: ""
 ogImage: ""
 ---
 
-## Einleitung
+<!-- Persönlicher Magazinbeitrag: Überschriften frei wählen, Unpassendes weglassen. -->
 
-## Die Ausgangslage
+## Worum es geht
 
-## Meine Erfahrungen
+<!-- Die eigene Beobachtung, Idee oder Ausgangsfrage. -->
 
-## Praktische Empfehlung
+## Die Geschichte
 
-## Fazit
+<!-- Erlebnisse, Versuche, Eindrücke und Bilder – in der Reihenfolge, die zur Geschichte passt. -->
+
+## Was bleibt
+
+<!-- Offen für ein Fazit, eine neue Frage oder einen persönlichen Schluss. -->

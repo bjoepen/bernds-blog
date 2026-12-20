@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ContentCard from '../../components/ContentCard.astro';
+import { getCollection } from 'astro:content';
+
+const entries = (await getCollection('fotospots', ({ data }) => !data.draft))
+  .sort((a,b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf() || a.id.localeCompare(b.id));
+---
+<BaseLayout title="Fotospots" description="Persönliche Fotospots: Motive, Licht und Erfahrungen vor Ort.">
+  <header class="page-header"><div class="container"><div class="eyebrow">Mit der Kamera unterwegs</div><h1>Fotospots</h1><p class="lead">Orte, die fotografisch in Erinnerung geblieben sind – mit eigenen Beobachtungen statt Motivlisten.</p></div></header>
+  <section class="section"><div class="container"><div class="grid">
+    {entries.length
+      ? entries.map((entry) => <ContentCard href={`/fotospots/${entry.id}/`} eyebrow={entry.data.place} title={entry.data.title} description={entry.data.description} tags={entry.data.tags} image={entry.data.heroImage} imageAlt={entry.data.heroAlt || entry.data.title} />)
+      : <div class="notice">Hier entstehen nach und nach persönliche Fotospot-Beiträge.</div>}
+  </div></div></section>
+</BaseLayout>
