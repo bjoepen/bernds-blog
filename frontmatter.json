@@ -1805,7 +1805,7 @@
       "fileType": "md",
       "clearEmpty": true,
       "template": "[[workspace]]/.frontmatter/templates/artikel.md",
-      "previewPath": "'artikel/' + $fileName",
+      "previewPath": "/artikel",
       "fields": [
         {
           "title": "Inhaltstyp",
@@ -1904,7 +1904,8 @@
           "name": "ogImage",
           "type": "image"
         }
-      ]
+      ],
+      "trailingSlash": true
     },
     {
       "name": "reisetag-mobile",
